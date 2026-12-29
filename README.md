@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ghratanshu Swaroop Sahu 👋
 
-<!--
-**TANSHU94/TANSHU94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer interested in building scalable web applications with React, Node.js, and Python.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Technologies |
+| --- | --- |
+| Frontend | React |
+| Backend | Node.js, Python |
+| Focus | Full-stack web development, scalable applications |
+
+## Let's connect
+
+I'm open to development opportunities and collaboration.
+
+- [LinkedIn](https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/)
+- [Instagram](https://www.instagram.com/___tanshu__/)
