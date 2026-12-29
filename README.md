@@ -11,6 +11,16 @@ I'm Ghratanshu Swaroop Sahu, a full-stack developer focused on building scalable
 
 I'm open to full-stack development opportunities and collaboration.
 
+## Featured project
+
+### [DR. DOOM — Personal AI Assistant](https://github.com/TANSHU94/DR-DOOM-Showcase)
+
+A voice-enabled desktop assistant presentation built on the MARK LVII foundation. The project explores conversational AI, a customizable dashboard, research workflows, and scheduled tasks.
+
+**Python** · **Voice AI** · **Desktop interface** · **Automation**
+
+[Explore the project showcase](https://github.com/TANSHU94/DR-DOOM-Showcase) · [Original foundation by FatihMakes](https://github.com/FatihMakes/Mark-LVII)
+
 ## Technical stack
 
 | Area | Technologies |
