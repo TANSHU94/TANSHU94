@@ -7,34 +7,35 @@
 
 ## About me
 
-I'm Ghratanshu Swaroop Sahu, a full-stack developer focused on building scalable web applications. I work with React on the frontend and use Node.js and Python for backend development.
+I'm Ghratanshu Swaroop Sahu, a full-stack developer working with React, Node.js, and Python. My interests include scalable web applications, conversational AI, and desktop automation.
 
 I'm open to full-stack development opportunities and collaboration.
 
 ## Featured project
 
-### [DR. DOOM — Personal AI Assistant](https://github.com/TANSHU94/DR-DOOM-Showcase)
+### [DR. DOOM — Personal AI Assistant](https://github.com/TANSHU94/DR-DOOM)
 
-A voice-enabled desktop assistant presentation built on the MARK LVII foundation. The project explores conversational AI, a customizable dashboard, research workflows, and scheduled tasks.
+A voice-enabled desktop assistant with configurable AI providers, an animated interface, research workflows, and scheduled tasks. The project builds on the MARK LVII foundation by FatihMakes and includes the customized DR. DOOM presentation.
 
-**Python** · **Voice AI** · **Desktop interface** · **Automation**
+**Python** · **Voice AI** · **Desktop GUI** · **Automation**
 
-[Explore the project showcase](https://github.com/TANSHU94/DR-DOOM-Showcase) · [Original foundation by FatihMakes](https://github.com/FatihMakes/Mark-LVII)
+[View source and documentation](https://github.com/TANSHU94/DR-DOOM)
 
 ## Technical stack
 
 | Area | Technologies |
 | --- | --- |
-| Frontend development | React |
-| Backend development | Node.js, Python |
-| Core focus | Full-stack web applications |
+| Frontend | React |
+| Backend | Node.js, Python |
+| Focus | Full-stack applications, conversational AI |
 
 ## Engineering interests
 
-- Building maintainable interfaces with reusable components
+- Maintainable interfaces and reusable components
 - Connecting frontend experiences to backend services
-- Designing web applications with scalability in mind
+- Voice interaction and task automation
+- Scalable web application design
 
 ## Contact
 
-For development opportunities or collaboration, reach me on [LinkedIn](https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/) or by [email](mailto:swaroopsahughratanshu@gmail.com).
+For development opportunities or collaboration, connect on [LinkedIn](https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/) or [send an email](mailto:swaroopsahughratanshu@gmail.com).
