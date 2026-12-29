@@ -48,3 +48,5 @@ An interactive, single-page lost-and-found prototype for reporting and searching
 **HTML** · **CSS** · **JavaScript**
 
 [View project source](https://github.com/TANSHU94/FindIt)
+
+[Live demo](https://tanshu94.github.io/FindIt/)
