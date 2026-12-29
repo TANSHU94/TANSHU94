@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Ghratanshu Swaroop Sahu</title>
+  <desc id="desc">Full-stack developer portfolio banner</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b30"/><stop offset="1" stop-color="#18344a"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#56e0c1"/><stop offset="1" stop-color="#3289d8"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#89b3c9" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="url(#bg)"/>
+  <path d="M675 0H986Q1000 0 1000 14V246Q1000 260 986 260H590Z" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity=".68">
+    <path d="M728 -20L870 62V198L728 280 650 235V25Z"/>
+    <path d="M728 8L846 76V184L728 252 674 221V39Z"/>
+    <path d="M728 36L822 90V170L728 224 698 207V53Z"/>
+    <path d="M728 64L798 104V156L728 196 722 193V67Z"/>
+    <path d="M870 62L974 2M870 198L974 258M846 76L977 0M846 184L978 260"/>
+  </g>
+  <rect x="44" y="46" width="35" height="4" rx="2" fill="#56e0c1"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="44" y="82" font-size="15" font-weight="600" letter-spacing="3" fill="#77dec9">DEVELOPER PORTFOLIO</text>
+    <text x="42" y="143" font-size="42" font-weight="700" fill="#f4f8fc">Ghratanshu Swaroop Sahu</text>
+    <text x="44" y="183" font-size="23" fill="#bfd1e2">Full-Stack Developer</text>
+    <text x="44" y="221" font-size="16" fill="#9db5c9">React  ·  Node.js  ·  Python</text>
+  </g>
+</svg>
