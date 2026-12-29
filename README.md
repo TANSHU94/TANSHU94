@@ -39,3 +39,12 @@ A voice-enabled desktop assistant with configurable AI providers, an animated in
 ## Contact
 
 For development opportunities or collaboration, connect on [LinkedIn](https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/) or [send an email](mailto:swaroopsahughratanshu@gmail.com).
+
+
+## FindIt — Digital Lost & Found
+
+An interactive, single-page lost-and-found prototype for reporting and searching for items, with a simulated staff dashboard and responsive interface. Reports in the prototype are temporary and clear on reload.
+
+**HTML** · **CSS** · **JavaScript**
+
+[View project source](https://github.com/TANSHU94/FindIt)
