@@ -1,18 +1,30 @@
-# Hi, I'm Ghratanshu Swaroop Sahu 👋
+![Ghratanshu Swaroop Sahu — Full-Stack Developer](./assets/profile-banner.svg)
 
-I'm a full-stack developer interested in building scalable web applications with React, Node.js, and Python.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/">LinkedIn</a> ·
+  <a href="mailto:swaroopsahughratanshu@gmail.com">Email</a>
+</p>
 
-## What I work with
+## About me
+
+I'm Ghratanshu Swaroop Sahu, a full-stack developer focused on building scalable web applications. I work with React on the frontend and use Node.js and Python for backend development.
+
+I'm open to full-stack development opportunities and collaboration.
+
+## Technical stack
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | React |
-| Backend | Node.js, Python |
-| Focus | Full-stack web development, scalable applications |
+| Frontend development | React |
+| Backend development | Node.js, Python |
+| Core focus | Full-stack web applications |
 
-## Let's connect
+## Engineering interests
 
-I'm open to development opportunities and collaboration.
+- Building maintainable interfaces with reusable components
+- Connecting frontend experiences to backend services
+- Designing web applications with scalability in mind
 
-- [LinkedIn](https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/)
-- [Instagram](https://www.instagram.com/___tanshu__/)
+## Contact
+
+For development opportunities or collaboration, reach me on [LinkedIn](https://www.linkedin.com/in/ghratanshu-swaroop-sahu-97764041a/) or by [email](mailto:swaroopsahughratanshu@gmail.com).
